@@ -3,7 +3,7 @@ package jd.cheng.leetcode.offer;
 import static org.assertj.core.api.Assertions.*;
 
 import jd.cheng.leetcode.TreeNode;
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 /**
  * @author jucheng

@@ -2,7 +2,7 @@ package jd.cheng.leetcode.algorithm;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 /**
  * @author jucheng

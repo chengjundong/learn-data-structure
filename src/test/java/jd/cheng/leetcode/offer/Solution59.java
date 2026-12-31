@@ -2,7 +2,7 @@ package jd.cheng.leetcode.offer;
 
 import static org.assertj.core.api.Assertions.*;
 
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 /**
  * @author jucheng
@@ -11,7 +11,6 @@ import org.junit.Test;
 public class Solution59 {
 
   private int[] result;
-  private int x = 0;
 
   public int[] maxSlidingWindow(int[] nums, int k) {
     if(nums == null || nums.length == 0 || k < 1) return nums;
@@ -26,7 +25,7 @@ public class Solution59 {
     for(int i=start+1; i<=end; i++) {
       if(nums[i] > max) max = nums[i];
     }
-    result[x++] = max;
+    result[start] = max;
     this.recur(nums, start+1, end+1);
   }
 

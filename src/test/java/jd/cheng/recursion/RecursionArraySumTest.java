@@ -2,16 +2,11 @@ package jd.cheng.recursion;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import org.junit.Test;
-import org.junit.runner.RunWith;
-import org.junit.runners.Parameterized;
-import org.junit.runners.Parameterized.Parameter;
-import org.junit.runners.Parameterized.Parameters;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.MethodSource;
 
-@RunWith(Parameterized.class)
 public class RecursionArraySumTest {
 
-	@Parameters
 	public static Object[][] data() {
 		return new Object[][] {
 			{new int[] {1,2,3}, 6},
@@ -21,15 +16,10 @@ public class RecursionArraySumTest {
 			{new int[] {}, 0},
 		};
 	}
-	
-	@Parameter(0)
-	public int[] input;
-	
-	@Parameter(1)
-	public int expectation;
-	
-	@Test
-	public void test() {
+
+	@ParameterizedTest
+	@MethodSource("data")
+	public void test(int[] input, int expectation) {
 		assertThat(RecursionArraySum.sum(input)).isEqualTo(expectation);
 	}
 }

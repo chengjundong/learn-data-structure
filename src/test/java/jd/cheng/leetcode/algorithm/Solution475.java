@@ -1,7 +1,7 @@
 package jd.cheng.leetcode.algorithm;
 
 import java.util.Arrays;
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.*;
 

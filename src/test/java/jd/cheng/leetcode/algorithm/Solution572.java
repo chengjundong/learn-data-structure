@@ -1,7 +1,7 @@
 package jd.cheng.leetcode.algorithm;
 
 import jd.cheng.leetcode.TreeNode;
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.*;
 

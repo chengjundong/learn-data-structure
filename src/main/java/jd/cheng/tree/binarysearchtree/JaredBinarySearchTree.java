@@ -14,6 +14,7 @@ public class JaredBinarySearchTree<K extends Comparable<K>, V> {
 		
 		public TreeNode(K key, V value) {
 			this.key = key;
+			this.value = value;
 		}
 		
 		/**
@@ -272,6 +273,7 @@ public class JaredBinarySearchTree<K extends Comparable<K>, V> {
 		}
 		else if(n.left == null) {
 			min.key = n.key;
+			min.value = n.value;
 			TreeNode result = n.right;
 			n.right = null;
 			size--;

@@ -1,6 +1,6 @@
 package jd.cheng.leetcode.algorithm;
 
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 import java.util.ArrayDeque;
 import java.util.Queue;
@@ -39,7 +39,7 @@ public class Solution566 {
     public void test() throws Exception {
         int[][] nums = new int[][]{{1,2}, {3,4}};
         int[][] result = this.matrixReshape(nums, 1, 4);
-        assertThat(result).hasSize(1);
+        assertThat(result.length).isEqualTo(1);
         assertThat(result[0]).contains(1,2,3,4);
     }
 }

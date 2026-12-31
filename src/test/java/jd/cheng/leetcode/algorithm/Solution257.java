@@ -6,7 +6,7 @@ import java.util.LinkedList;
 import java.util.List;
 import java.util.StringJoiner;
 import jd.cheng.leetcode.TreeNode;
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 /**
  * @author jucheng

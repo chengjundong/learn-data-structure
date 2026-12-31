@@ -1,6 +1,6 @@
 package jd.cheng.leetcode.algorithm;
 
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 import java.util.Map;
 
