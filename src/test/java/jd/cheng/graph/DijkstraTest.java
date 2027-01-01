@@ -187,6 +187,18 @@ public class DijkstraTest {
                 ),
 
                 Arguments.of(
+                        "Premature termination",
+                        4,
+                        new int[][]{
+                                {0, 1, 1},
+                                {0, 2, 2},
+                                {2, 3, 3}
+                        },
+                        0,
+                        new int[]{0, 1, 2, 5}
+                ),
+
+                Arguments.of(
                         "Complex graph",
                         6,
                         new int[][]{
